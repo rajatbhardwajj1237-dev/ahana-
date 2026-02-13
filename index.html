@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Ahana ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Nunito:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <div class="theme-switch-wrapper">
+        <label class="theme-switch" for="checkbox">
+            <input type="checkbox" id="checkbox" />
+            <div class="slider round"></div>
+        </label>
+        <em>Dark Mode</em>
+    </div>
+
+    <!-- Background Cute Elements -->
+    <div class="background-elements">
+        <div class="floating-element">❤️</div>
+        <div class="floating-element">🌸</div>
+        <div class="floating-element">🧸</div>
+        <div class="floating-element">✨</div>
+        <div class="floating-element">🦋</div>
+    </div>
+
+    <main id="app">
+        <!-- Page 1: Intro -->
+        <section id="page1" class="page active">
+            <h1>Hey Ahana! 🌸</h1>
+            <p>I have something special to tell you...</p>
+            <button class="btn next-btn" onclick="nextPage(2)">What is it? ➡️</button>
+        </section>
+
+        <!-- Page 2: Compliment 1 -->
+        <section id="page2" class="page">
+            <h1>Even though we are miles apart... 🌍</h1>
+            <p>You are always close to my heart.</p>
+            <div class="character">🐶</div>
+            <button class="btn next-btn" onclick="nextPage(3)">Tell me more... ➡️</button>
+        </section>
+
+        <!-- Page 3: Compliment 2 -->
+        <section id="page3" class="page">
+            <h1>I can't wait for the day... ✈️</h1>
+            <p>When I can finally hold you in my arms.</p>
+            <div class="character">🐱</div>
+            <button class="btn next-btn" onclick="nextPage(4)">Aww... ➡️</button>
+        </section>
+
+        <!-- Page 4: Photo & "Best Gift" -->
+        <section id="page4" class="page">
+            <h1>You are worth every mile... 🗺️</h1>
+            <div class="photo-container">
+                <!-- User to replace ahana.jpg if needed -->
+                <img src="ahana.jpg" alt="Beautiful Ahana"
+                    onerror="this.src='https://placehold.co/300x400?text=Lovely+Ahana'">
+            </div>
+            <p>Distance means nothing when someone means everything. ❤️</p>
+            <button class="btn next-btn" onclick="nextPage(5)">Okay, last thing... ➡️</button>
+        </section>
+
+        <!-- Page 5: The Question -->
+        <section id="page5" class="page">
+            <h1 class="proposal-text">Will you be mine forever? 💍</h1>
+            <div class="buttons">
+                <button id="yesBtn" class="btn yes-btn" onclick="acceptProposal()">YES! 🥰</button>
+                <button id="noBtn" class="btn no-btn" onmouseover="moveButton()" onclick="moveButton()">No 😢</button>
+            </div>
+        </section>
+
+        <!-- Success Page -->
+        <section id="successPage" class="page">
+            <h1>YAYYY! I knew you'd say Yes! 🎉</h1>
+            <p>I love you so much, Ahana! ❤️❤️❤️</p>
+            <div class="character">🐰</div>
+            <button class="btn" onclick="location.reload()">Replay 🔄</button>
+        </section>
+    </main>
+
+    <!-- Hidden Message Trigger (Secret Heart) -->
+    <div id="secretHeart" onclick="revealSecret()">💖</div>
+
+    <!-- Hidden Message Modal -->
+    <div id="secretModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeSecret()">&times;</span>
+            <h2>My Secret Message 💌</h2>
+            <p>I love you the most and she is the best gift i have. ❤️</p>
+            <p>(You found the secret! You're amazing!)</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
